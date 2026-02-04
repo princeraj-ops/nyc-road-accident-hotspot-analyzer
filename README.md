@@ -1,5 +1,7 @@
 NYC Road Accident Hotspot Analyzer
 
+![NYC Accident Heatmap](assets/html.png)
+
 A high-performance data analytics engine built to identify traffic accident hotspots in New York City using parallel computing paradigms (MPI and OpenMP).
 
 🚀 Overview
@@ -39,6 +41,12 @@ NYC_accident pipeline.py: Data cleaning and interactive geospatial visualization
 🗺️ Visualization
 
 The final output includes an interactive heatmap of NYC, highlighting dense accident clusters in Manhattan, Brooklyn, and Queens, with specific hubs exceeding 16,000 recorded collisions.
+
+**Hybrid (MPI + OpenMP) Logs:**
+![Hybrid Performance](assets/mpi+open_mp-1.png)
+
+**MPI-Only Logs:**
+![MPI Performance](assets/mpi_only-1.png)
 
 📝 How to Run
 
