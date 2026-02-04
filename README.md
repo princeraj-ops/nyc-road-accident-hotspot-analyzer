@@ -32,9 +32,9 @@ serial.cpp: Serial baseline implementation.
 
 mpi_only.cpp: Distributed memory parallel model using MPI.
 
-top_hotspots.cpp: Hybrid parallel model (MPI + OpenMP) for maximum hardware utilization.
+hybrid_mpi_openmp_hotspot_analyzer.cpp: Hybrid parallel model (MPI + OpenMP) for maximum hardware utilization.
 
-hybrid_mpi_openmp_hotspot_analyzer.py: Data cleaning and interactive geospatial visualization using Folium.
+NYC_accident pipeline.py: Data cleaning and interactive geospatial visualization using Folium.
 
 🗺️ Visualization
 
@@ -46,13 +46,13 @@ C++ Compilation
 
 # For Serial
 
-g++ -O3 top_serial.cpp -o top_serial
+g++ -O3 serial.cpp -o serial
 
 # For Hybrid MPI + OpenMP
 
-mpic++ -O3 -fopenmp top_hotspots.cpp -o top_hotspots
-mpirun -np 8 ./top_hotspots collision_data.csv
+mpic++ -O3 -fopenmp hybrid_mpi_openmp_hotspot_analyzer.cpp -o hybrid_mpi_openmp_hotspot_analyzer
+mpirun -np 8 ./hybrid_mpi_openmp_hotspot_analyzer collision_data.csv
 
 Python Visualization
 
-python analysis_visualization.py
+python NYC_accident pipeline.py
